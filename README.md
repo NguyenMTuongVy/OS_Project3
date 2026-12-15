@@ -103,23 +103,25 @@ git clone https://github.com/NguyenMTuongVy/OS_Project3.git
 
 
 Enter the project directory:
+
 cd OS_Project3
 
 
 Step 4: Configure and build
+
 cmake -S . -B build
 cmake --build build --parallel
 
 
 Step 5: Run all tests
+
 ctest --test-dir build --output-on-failure
 
 
 Step 6: Run the benchmark
+
 ./build/benchmark
 
-
-Note: Replace https://github.com/NguyenMTuongVy/OS_Project3.git with the actual repository URL after the project is uploaded to GitHub.
 
 ## 6. Test Suite
 The project includes tests covering:
