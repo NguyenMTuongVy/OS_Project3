@@ -99,7 +99,7 @@ sudo apt install -y build-essential cmake git
 Step 3: Download the project
 Clone the GitHub repository:
 
-git clone <GITHUB_REPOSITORY_URL>
+git clone https://github.com/NguyenMTuongVy/OS_Project3.git
 
 
 Enter the project directory:
@@ -119,7 +119,7 @@ Step 6: Run the benchmark
 ./build/benchmark
 
 
-Note: Replace <GITHUB_REPOSITORY_URL> with the actual repository URL after the project is uploaded to GitHub.
+Note: Replace https://github.com/NguyenMTuongVy/OS_Project3.git with the actual repository URL after the project is uploaded to GitHub.
 
 ## 6. Test Suite
 The project includes tests covering:
