@@ -1,0 +1,18 @@
+========================================
+ ACTUAL LOCK-FREE QUEUE STALLED-PRODUCER TEST
+========================================
+[HOOK] Producer A reserved position 0.
+[HOOK] Producer A is paused before publishing event 100.
+[STEP 1] Producer A has reserved a position but has not published.
+[STEP 2] Producer B successfully published event 200.
+[STEP 3] Consumer attempts dequeue while Producer A is paused.
+[OBSERVED] Consumer returned QUEUE_EMPTY.
+[OBSERVED] Event 200 was published, but position 0 is not ready.
+[STEP 4] Producer A resumed and published event 100.
+[STEP 5] Consumer dequeued event 100.
+[STEP 6] Consumer dequeued event 200.
+----------------------------------------
+[PASS] ACTUAL LOCK-FREE QUEUE TEST PASSED.
+The stalled producer delayed access to a later
+published event in the real queue implementation.
+========================================

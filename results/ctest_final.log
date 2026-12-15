@@ -1,0 +1,25 @@
+Test project /Users/maivy/Documents/OS_Project3/build
+      Start  1: test_mutex_queue
+ 1/10 Test  #1: test_mutex_queue .................   Passed    0.00 sec
+      Start  2: test_multithread
+ 2/10 Test  #2: test_multithread .................   Passed    0.00 sec
+      Start  3: test_lockfree_queue
+ 3/10 Test  #3: test_lockfree_queue ..............   Passed    0.00 sec
+      Start  4: test_lockfree_multithread
+ 4/10 Test  #4: test_lockfree_multithread ........   Passed    0.00 sec
+      Start  5: test_lockfree_ordering
+ 5/10 Test  #5: test_lockfree_ordering ...........   Passed    0.00 sec
+      Start  6: test_lockfree_stress
+ 6/10 Test  #6: test_lockfree_stress .............   Passed    0.01 sec
+      Start  7: test_lockfree_reuse
+ 7/10 Test  #7: test_lockfree_reuse ..............   Passed    0.02 sec
+      Start  8: test_lockfree_randomized
+ 8/10 Test  #8: test_lockfree_randomized .........   Passed    0.01 sec
+      Start  9: test_atomic_capabilities
+ 9/10 Test  #9: test_atomic_capabilities .........   Passed    0.00 sec
+      Start 10: test_stalled_producer
+10/10 Test #10: test_stalled_producer ............   Passed    0.00 sec
+
+100% tests passed out of 10
+
+Total Test time (real) =   0.05 sec

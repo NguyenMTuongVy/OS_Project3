@@ -1,0 +1,1843 @@
+====================================================
+       QUEUE PERFORMANCE EVALUATION
+====================================================
+Events per producer : 20000
+Queue capacity      : 1024
+Measured runs       : 10
+Configurations      : 5
+
+
+====================================================
+CONFIGURATION: 1 Producers / 1 Consumers
+Total events: 20000
+====================================================
+
+---------------- RUN 1/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 8.171 ms
+Throughput      : 2447680.82 events/sec
+Average latency : 20.845 us
+P95 latency     : 107.000 us
+P99 latency     : 166.000 us
+Fairness index  : 1.0000
+CPU user time   : 6.657 ms
+CPU system time : 6.808 ms
+CPU utilization : 164.79% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 4.238 ms
+Throughput      : 4719207.17 events/sec
+Average latency : 88.529 us
+P95 latency     : 265.000 us
+P99 latency     : 266.000 us
+Fairness index  : 1.0000
+CPU user time   : 8.183 ms
+CPU system time : 0.115 ms
+CPU utilization : 195.80% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 2/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 7.347 ms
+Throughput      : 2722199.54 events/sec
+Average latency : 11.593 us
+P95 latency     : 35.000 us
+P99 latency     : 54.000 us
+Fairness index  : 1.0000
+CPU user time   : 7.242 ms
+CPU system time : 5.123 ms
+CPU utilization : 168.30% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 4.395 ms
+Throughput      : 4550625.71 events/sec
+Average latency : 11.910 us
+P95 latency     : 34.000 us
+P99 latency     : 34.000 us
+Fairness index  : 1.0000
+CPU user time   : 8.710 ms
+CPU system time : 0.046 ms
+CPU utilization : 199.23% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 3/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 5.384 ms
+Throughput      : 3714710.25 events/sec
+Average latency : 237.507 us
+P95 latency     : 373.000 us
+P99 latency     : 409.000 us
+Fairness index  : 1.0000
+CPU user time   : 6.470 ms
+CPU system time : 2.766 ms
+CPU utilization : 171.55% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 3.169 ms
+Throughput      : 6311139.16 events/sec
+Average latency : 27.326 us
+P95 latency     : 52.000 us
+P99 latency     : 52.000 us
+Fairness index  : 1.0000
+CPU user time   : 6.275 ms
+CPU system time : 0.033 ms
+CPU utilization : 199.05% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 4/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 6.502 ms
+Throughput      : 3075976.62 events/sec
+Average latency : 12.336 us
+P95 latency     : 72.000 us
+P99 latency     : 148.000 us
+Fairness index  : 1.0000
+CPU user time   : 6.521 ms
+CPU system time : 4.390 ms
+CPU utilization : 167.81% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 3.103 ms
+Throughput      : 6445375.44 events/sec
+Average latency : 126.655 us
+P95 latency     : 185.000 us
+P99 latency     : 185.000 us
+Fairness index  : 1.0000
+CPU user time   : 6.116 ms
+CPU system time : 0.035 ms
+CPU utilization : 198.23% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 5/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 5.530 ms
+Throughput      : 3616636.53 events/sec
+Average latency : 272.441 us
+P95 latency     : 361.000 us
+P99 latency     : 380.000 us
+Fairness index  : 1.0000
+CPU user time   : 5.336 ms
+CPU system time : 3.786 ms
+CPU utilization : 164.95% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 2.491 ms
+Throughput      : 8028904.05 events/sec
+Average latency : 53.483 us
+P95 latency     : 107.000 us
+P99 latency     : 107.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.884 ms
+CPU system time : 0.038 ms
+CPU utilization : 197.59% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 6/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 3.477 ms
+Throughput      : 5752085.13 events/sec
+Average latency : 157.141 us
+P95 latency     : 215.000 us
+P99 latency     : 231.000 us
+Fairness index  : 1.0000
+CPU user time   : 3.739 ms
+CPU system time : 2.081 ms
+CPU utilization : 167.39% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 2.442 ms
+Throughput      : 8190008.19 events/sec
+Average latency : 9.095 us
+P95 latency     : 43.000 us
+P99 latency     : 44.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.830 ms
+CPU system time : 0.030 ms
+CPU utilization : 199.02% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 7/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 2.914 ms
+Throughput      : 6863417.98 events/sec
+Average latency : 57.020 us
+P95 latency     : 114.000 us
+P99 latency     : 128.000 us
+Fairness index  : 1.0000
+CPU user time   : 2.243 ms
+CPU system time : 2.351 ms
+CPU utilization : 157.65% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 2.417 ms
+Throughput      : 8274720.73 events/sec
+Average latency : 71.967 us
+P95 latency     : 140.000 us
+P99 latency     : 142.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.807 ms
+CPU system time : 0.023 ms
+CPU utilization : 199.83% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 8/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 2.711 ms
+Throughput      : 7377351.53 events/sec
+Average latency : 40.288 us
+P95 latency     : 123.000 us
+P99 latency     : 143.000 us
+Fairness index  : 1.0000
+CPU user time   : 2.074 ms
+CPU system time : 2.176 ms
+CPU utilization : 156.77% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 2.429 ms
+Throughput      : 8233841.09 events/sec
+Average latency : 99.814 us
+P95 latency     : 141.000 us
+P99 latency     : 142.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.817 ms
+CPU system time : 0.022 ms
+CPU utilization : 199.22% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 9/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 4.292 ms
+Throughput      : 4659832.25 events/sec
+Average latency : 209.038 us
+P95 latency     : 284.000 us
+P99 latency     : 305.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.347 ms
+CPU system time : 2.777 ms
+CPU utilization : 165.98% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 2.164 ms
+Throughput      : 9242144.18 events/sec
+Average latency : 14.344 us
+P95 latency     : 58.000 us
+P99 latency     : 71.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.270 ms
+CPU system time : 0.022 ms
+CPU utilization : 198.34% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 10/10 ----------------
+
+MUTEX | Producers=1 Consumers=1
+Wall time       : 2.522 ms
+Throughput      : 7930214.12 events/sec
+Average latency : 53.885 us
+P95 latency     : 104.000 us
+P99 latency     : 116.000 us
+Fairness index  : 1.0000
+CPU user time   : 1.903 ms
+CPU system time : 2.068 ms
+CPU utilization : 157.45% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=1 Consumers=1
+Wall time       : 2.090 ms
+Throughput      : 9569377.99 events/sec
+Average latency : 11.261 us
+P95 latency     : 12.000 us
+P99 latency     : 12.000 us
+Fairness index  : 1.0000
+CPU user time   : 4.152 ms
+CPU system time : 0.020 ms
+CPU utilization : 199.62% of one CPU
+Consumed        : 20000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+
+====================================================
+CONFIGURATION: 2 Producers / 2 Consumers
+Total events: 40000
+====================================================
+
+---------------- RUN 1/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.404 ms
+Throughput      : 5402485.14 events/sec
+Average latency : 28.280 us
+P95 latency     : 96.000 us
+P99 latency     : 121.000 us
+Fairness index  : 0.9989
+CPU user time   : 6.380 ms
+CPU system time : 14.320 ms
+CPU utilization : 279.58% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.931 ms
+Throughput      : 6744225.26 events/sec
+Average latency : 99.192 us
+P95 latency     : 134.000 us
+P99 latency     : 150.000 us
+Fairness index  : 0.9976
+CPU user time   : 22.635 ms
+CPU system time : 0.198 ms
+CPU utilization : 384.98% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 2/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.381 ms
+Throughput      : 5419319.88 events/sec
+Average latency : 43.558 us
+P95 latency     : 163.000 us
+P99 latency     : 206.000 us
+Fairness index  : 0.9992
+CPU user time   : 7.927 ms
+CPU system time : 13.383 ms
+CPU utilization : 288.71% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.270 ms
+Throughput      : 7590132.83 events/sec
+Average latency : 111.119 us
+P95 latency     : 135.000 us
+P99 latency     : 145.000 us
+Fairness index  : 0.9996
+CPU user time   : 20.163 ms
+CPU system time : 0.260 ms
+CPU utilization : 387.53% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 3/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.227 ms
+Throughput      : 5534800.06 events/sec
+Average latency : 37.261 us
+P95 latency     : 108.000 us
+P99 latency     : 138.000 us
+Fairness index  : 0.9955
+CPU user time   : 6.287 ms
+CPU system time : 14.019 ms
+CPU utilization : 280.97% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.942 ms
+Throughput      : 6731740.15 events/sec
+Average latency : 87.883 us
+P95 latency     : 148.000 us
+P99 latency     : 165.000 us
+Fairness index  : 0.9979
+CPU user time   : 22.091 ms
+CPU system time : 0.267 ms
+CPU utilization : 376.27% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 4/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.463 ms
+Throughput      : 5359774.89 events/sec
+Average latency : 41.347 us
+P95 latency     : 135.000 us
+P99 latency     : 155.000 us
+Fairness index  : 0.9996
+CPU user time   : 6.163 ms
+CPU system time : 14.324 ms
+CPU utilization : 274.51% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.148 ms
+Throughput      : 7770007.77 events/sec
+Average latency : 122.150 us
+P95 latency     : 138.000 us
+P99 latency     : 159.000 us
+Fairness index  : 0.9997
+CPU user time   : 19.778 ms
+CPU system time : 0.289 ms
+CPU utilization : 389.80% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 5/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.347 ms
+Throughput      : 5444399.07 events/sec
+Average latency : 30.336 us
+P95 latency     : 96.000 us
+P99 latency     : 122.000 us
+Fairness index  : 0.9968
+CPU user time   : 6.368 ms
+CPU system time : 14.342 ms
+CPU utilization : 281.88% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.116 ms
+Throughput      : 7818608.29 events/sec
+Average latency : 117.642 us
+P95 latency     : 141.000 us
+P99 latency     : 165.000 us
+Fairness index  : 0.9997
+CPU user time   : 19.410 ms
+CPU system time : 0.307 ms
+CPU utilization : 385.40% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 6/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.187 ms
+Throughput      : 5565604.56 events/sec
+Average latency : 43.496 us
+P95 latency     : 111.000 us
+P99 latency     : 123.000 us
+Fairness index  : 0.9978
+CPU user time   : 6.246 ms
+CPU system time : 13.914 ms
+CPU utilization : 280.51% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.291 ms
+Throughput      : 7560007.56 events/sec
+Average latency : 119.944 us
+P95 latency     : 140.000 us
+P99 latency     : 145.000 us
+Fairness index  : 0.9999
+CPU user time   : 19.884 ms
+CPU system time : 0.414 ms
+CPU utilization : 383.63% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 7/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.051 ms
+Throughput      : 5672954.19 events/sec
+Average latency : 45.207 us
+P95 latency     : 112.000 us
+P99 latency     : 141.000 us
+Fairness index  : 0.9998
+CPU user time   : 6.202 ms
+CPU system time : 13.800 ms
+CPU utilization : 283.68% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.242 ms
+Throughput      : 7630675.31 events/sec
+Average latency : 99.549 us
+P95 latency     : 130.000 us
+P99 latency     : 137.000 us
+Fairness index  : 0.9990
+CPU user time   : 20.004 ms
+CPU system time : 0.244 ms
+CPU utilization : 386.26% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 8/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.287 ms
+Throughput      : 5489227.39 events/sec
+Average latency : 47.624 us
+P95 latency     : 123.000 us
+P99 latency     : 157.000 us
+Fairness index  : 0.9952
+CPU user time   : 6.426 ms
+CPU system time : 13.917 ms
+CPU utilization : 279.17% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.892 ms
+Throughput      : 6788866.26 events/sec
+Average latency : 140.157 us
+P95 latency     : 205.000 us
+P99 latency     : 206.000 us
+Fairness index  : 0.9913
+CPU user time   : 21.785 ms
+CPU system time : 0.292 ms
+CPU utilization : 374.69% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 9/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.132 ms
+Throughput      : 5608524.96 events/sec
+Average latency : 34.767 us
+P95 latency     : 133.000 us
+P99 latency     : 167.000 us
+Fairness index  : 1.0000
+CPU user time   : 7.686 ms
+CPU system time : 12.710 ms
+CPU utilization : 285.98% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 6.661 ms
+Throughput      : 6005104.34 events/sec
+Average latency : 137.514 us
+P95 latency     : 221.000 us
+P99 latency     : 306.000 us
+Fairness index  : 0.9999
+CPU user time   : 22.779 ms
+CPU system time : 0.584 ms
+CPU utilization : 350.74% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 10/10 ----------------
+
+MUTEX | Producers=2 Consumers=2
+Wall time       : 7.761 ms
+Throughput      : 5153975.00 events/sec
+Average latency : 55.617 us
+P95 latency     : 146.000 us
+P99 latency     : 176.000 us
+Fairness index  : 0.9991
+CPU user time   : 6.131 ms
+CPU system time : 13.930 ms
+CPU utilization : 258.48% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=2 Consumers=2
+Wall time       : 5.422 ms
+Throughput      : 7377351.53 events/sec
+Average latency : 105.153 us
+P95 latency     : 157.000 us
+P99 latency     : 166.000 us
+Fairness index  : 0.9988
+CPU user time   : 20.424 ms
+CPU system time : 0.399 ms
+CPU utilization : 384.05% of one CPU
+Consumed        : 40000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+
+====================================================
+CONFIGURATION: 4 Producers / 2 Consumers
+Total events: 80000
+====================================================
+
+---------------- RUN 1/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 18.983 ms
+Throughput      : 4214297.00 events/sec
+Average latency : 204.921 us
+P95 latency     : 280.000 us
+P99 latency     : 313.000 us
+Fairness index  : 0.9998
+CPU user time   : 16.667 ms
+CPU system time : 49.974 ms
+CPU utilization : 351.06% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 20.299 ms
+Throughput      : 3941080.84 events/sec
+Average latency : 254.429 us
+P95 latency     : 360.000 us
+P99 latency     : 365.000 us
+Fairness index  : 0.9999
+CPU user time   : 103.377 ms
+CPU system time : 13.840 ms
+CPU utilization : 577.45% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 2/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 22.915 ms
+Throughput      : 3491162.99 events/sec
+Average latency : 252.367 us
+P95 latency     : 370.000 us
+P99 latency     : 418.000 us
+Fairness index  : 0.9998
+CPU user time   : 15.029 ms
+CPU system time : 63.972 ms
+CPU utilization : 344.76% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 18.525 ms
+Throughput      : 4318488.53 events/sec
+Average latency : 222.667 us
+P95 latency     : 283.000 us
+P99 latency     : 360.000 us
+Fairness index  : 0.9972
+CPU user time   : 95.634 ms
+CPU system time : 7.850 ms
+CPU utilization : 558.62% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 3/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 20.014 ms
+Throughput      : 3997201.96 events/sec
+Average latency : 221.702 us
+P95 latency     : 305.000 us
+P99 latency     : 332.000 us
+Fairness index  : 0.9999
+CPU user time   : 13.088 ms
+CPU system time : 55.537 ms
+CPU utilization : 342.88% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 16.440 ms
+Throughput      : 4866180.05 events/sec
+Average latency : 200.778 us
+P95 latency     : 233.000 us
+P99 latency     : 336.000 us
+Fairness index  : 0.9988
+CPU user time   : 86.142 ms
+CPU system time : 7.141 ms
+CPU utilization : 567.41% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 4/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 19.812 ms
+Throughput      : 4037956.79 events/sec
+Average latency : 233.100 us
+P95 latency     : 316.000 us
+P99 latency     : 348.000 us
+Fairness index  : 0.9997
+CPU user time   : 15.856 ms
+CPU system time : 53.173 ms
+CPU utilization : 348.42% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 19.196 ms
+Throughput      : 4167534.90 events/sec
+Average latency : 233.595 us
+P95 latency     : 309.000 us
+P99 latency     : 359.000 us
+Fairness index  : 0.9999
+CPU user time   : 101.494 ms
+CPU system time : 10.288 ms
+CPU utilization : 582.32% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 5/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 18.361 ms
+Throughput      : 4357061.16 events/sec
+Average latency : 187.092 us
+P95 latency     : 273.000 us
+P99 latency     : 295.000 us
+Fairness index  : 0.9985
+CPU user time   : 16.126 ms
+CPU system time : 48.075 ms
+CPU utilization : 349.66% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 21.010 ms
+Throughput      : 3807710.61 events/sec
+Average latency : 263.868 us
+P95 latency     : 359.000 us
+P99 latency     : 363.000 us
+Fairness index  : 0.9987
+CPU user time   : 104.454 ms
+CPU system time : 16.162 ms
+CPU utilization : 574.09% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 6/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 20.192 ms
+Throughput      : 3961965.13 events/sec
+Average latency : 221.537 us
+P95 latency     : 306.000 us
+P99 latency     : 333.000 us
+Fairness index  : 0.9998
+CPU user time   : 12.819 ms
+CPU system time : 57.649 ms
+CPU utilization : 348.99% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 18.253 ms
+Throughput      : 4382841.18 events/sec
+Average latency : 226.091 us
+P95 latency     : 256.000 us
+P99 latency     : 259.000 us
+Fairness index  : 0.9980
+CPU user time   : 95.892 ms
+CPU system time : 8.491 ms
+CPU utilization : 571.87% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 7/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 18.701 ms
+Throughput      : 4277846.10 events/sec
+Average latency : 217.712 us
+P95 latency     : 273.000 us
+P99 latency     : 289.000 us
+Fairness index  : 0.9998
+CPU user time   : 15.769 ms
+CPU system time : 49.811 ms
+CPU utilization : 350.68% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 19.297 ms
+Throughput      : 4145722.13 events/sec
+Average latency : 240.801 us
+P95 latency     : 355.000 us
+P99 latency     : 359.000 us
+Fairness index  : 0.9978
+CPU user time   : 99.631 ms
+CPU system time : 11.357 ms
+CPU utilization : 575.16% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 8/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 19.401 ms
+Throughput      : 4123498.79 events/sec
+Average latency : 221.033 us
+P95 latency     : 296.000 us
+P99 latency     : 335.000 us
+Fairness index  : 0.9999
+CPU user time   : 15.611 ms
+CPU system time : 52.363 ms
+CPU utilization : 350.36% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 18.931 ms
+Throughput      : 4225872.91 events/sec
+Average latency : 235.074 us
+P95 latency     : 265.000 us
+P99 latency     : 357.000 us
+Fairness index  : 0.9997
+CPU user time   : 100.018 ms
+CPU system time : 9.477 ms
+CPU utilization : 578.39% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 9/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 19.565 ms
+Throughput      : 4088934.32 events/sec
+Average latency : 218.832 us
+P95 latency     : 297.000 us
+P99 latency     : 326.000 us
+Fairness index  : 0.9993
+CPU user time   : 12.849 ms
+CPU system time : 55.309 ms
+CPU utilization : 348.37% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 18.413 ms
+Throughput      : 4344756.42 events/sec
+Average latency : 228.752 us
+P95 latency     : 257.000 us
+P99 latency     : 260.000 us
+Fairness index  : 0.9990
+CPU user time   : 98.059 ms
+CPU system time : 8.533 ms
+CPU utilization : 578.90% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 10/10 ----------------
+
+MUTEX | Producers=4 Consumers=2
+Wall time       : 19.359 ms
+Throughput      : 4132444.86 events/sec
+Average latency : 202.521 us
+P95 latency     : 297.000 us
+P99 latency     : 354.000 us
+Fairness index  : 0.9999
+CPU user time   : 16.400 ms
+CPU system time : 52.285 ms
+CPU utilization : 354.80% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=2
+Wall time       : 19.143 ms
+Throughput      : 4179073.29 events/sec
+Average latency : 240.449 us
+P95 latency     : 262.000 us
+P99 latency     : 356.000 us
+Fairness index  : 0.9995
+CPU user time   : 100.792 ms
+CPU system time : 10.753 ms
+CPU utilization : 582.69% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+
+====================================================
+CONFIGURATION: 4 Producers / 4 Consumers
+Total events: 80000
+====================================================
+
+---------------- RUN 1/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.798 ms
+Throughput      : 3846523.70 events/sec
+Average latency : 104.783 us
+P95 latency     : 265.000 us
+P99 latency     : 310.000 us
+Fairness index  : 0.9998
+CPU user time   : 18.234 ms
+CPU system time : 83.927 ms
+CPU utilization : 491.21% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 20.965 ms
+Throughput      : 3815883.62 events/sec
+Average latency : 245.176 us
+P95 latency     : 288.000 us
+P99 latency     : 299.000 us
+Fairness index  : 0.9983
+CPU user time   : 135.255 ms
+CPU system time : 2.232 ms
+CPU utilization : 655.79% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 2/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.568 ms
+Throughput      : 3889537.15 events/sec
+Average latency : 70.359 us
+P95 latency     : 179.000 us
+P99 latency     : 262.000 us
+Fairness index  : 0.9996
+CPU user time   : 17.729 ms
+CPU system time : 80.183 ms
+CPU utilization : 476.04% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 21.015 ms
+Throughput      : 3806804.66 events/sec
+Average latency : 228.719 us
+P95 latency     : 280.000 us
+P99 latency     : 282.000 us
+Fairness index  : 0.9903
+CPU user time   : 134.455 ms
+CPU system time : 1.513 ms
+CPU utilization : 647.00% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 3/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 21.084 ms
+Throughput      : 3794346.42 events/sec
+Average latency : 70.165 us
+P95 latency     : 192.000 us
+P99 latency     : 291.000 us
+Fairness index  : 0.9989
+CPU user time   : 15.452 ms
+CPU system time : 84.829 ms
+CPU utilization : 475.63% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 21.257 ms
+Throughput      : 3763466.15 events/sec
+Average latency : 242.021 us
+P95 latency     : 278.000 us
+P99 latency     : 291.000 us
+Fairness index  : 0.9992
+CPU user time   : 143.782 ms
+CPU system time : 1.518 ms
+CPU utilization : 683.54% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 4/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.987 ms
+Throughput      : 3811883.55 events/sec
+Average latency : 74.208 us
+P95 latency     : 193.000 us
+P99 latency     : 261.000 us
+Fairness index  : 0.9994
+CPU user time   : 14.838 ms
+CPU system time : 84.937 ms
+CPU utilization : 475.41% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 21.441 ms
+Throughput      : 3731169.26 events/sec
+Average latency : 249.388 us
+P95 latency     : 282.000 us
+P99 latency     : 287.000 us
+Fairness index  : 0.9995
+CPU user time   : 143.247 ms
+CPU system time : 4.252 ms
+CPU utilization : 687.93% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 5/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 19.999 ms
+Throughput      : 4000200.01 events/sec
+Average latency : 80.086 us
+P95 latency     : 194.000 us
+P99 latency     : 261.000 us
+Fairness index  : 0.9997
+CPU user time   : 14.604 ms
+CPU system time : 79.906 ms
+CPU utilization : 472.57% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 20.934 ms
+Throughput      : 3821534.35 events/sec
+Average latency : 238.784 us
+P95 latency     : 276.000 us
+P99 latency     : 298.000 us
+Fairness index  : 0.9955
+CPU user time   : 140.378 ms
+CPU system time : 1.910 ms
+CPU utilization : 679.70% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 6/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.142 ms
+Throughput      : 3971800.22 events/sec
+Average latency : 87.868 us
+P95 latency     : 209.000 us
+P99 latency     : 248.000 us
+Fairness index  : 0.9986
+CPU user time   : 17.745 ms
+CPU system time : 78.469 ms
+CPU utilization : 477.68% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 20.212 ms
+Throughput      : 3958044.73 events/sec
+Average latency : 222.308 us
+P95 latency     : 282.000 us
+P99 latency     : 285.000 us
+Fairness index  : 0.9988
+CPU user time   : 121.949 ms
+CPU system time : 2.726 ms
+CPU utilization : 616.84% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 7/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.287 ms
+Throughput      : 3943412.04 events/sec
+Average latency : 53.990 us
+P95 latency     : 155.000 us
+P99 latency     : 192.000 us
+Fairness index  : 0.9987
+CPU user time   : 14.961 ms
+CPU system time : 79.839 ms
+CPU utilization : 467.29% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 21.219 ms
+Throughput      : 3770205.95 events/sec
+Average latency : 250.789 us
+P95 latency     : 278.000 us
+P99 latency     : 286.000 us
+Fairness index  : 0.9998
+CPU user time   : 145.192 ms
+CPU system time : 1.231 ms
+CPU utilization : 690.06% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 8/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.689 ms
+Throughput      : 3866789.11 events/sec
+Average latency : 55.656 us
+P95 latency     : 155.000 us
+P99 latency     : 241.000 us
+Fairness index  : 0.9991
+CPU user time   : 15.091 ms
+CPU system time : 81.488 ms
+CPU utilization : 466.81% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 19.036 ms
+Throughput      : 4202563.56 events/sec
+Average latency : 177.451 us
+P95 latency     : 250.000 us
+P99 latency     : 252.000 us
+Fairness index  : 0.9998
+CPU user time   : 129.724 ms
+CPU system time : 1.690 ms
+CPU utilization : 690.34% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 9/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 20.599 ms
+Throughput      : 3883683.67 events/sec
+Average latency : 62.776 us
+P95 latency     : 165.000 us
+P99 latency     : 223.000 us
+Fairness index  : 0.9997
+CPU user time   : 18.432 ms
+CPU system time : 79.671 ms
+CPU utilization : 476.25% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 21.481 ms
+Throughput      : 3724221.40 events/sec
+Average latency : 266.074 us
+P95 latency     : 284.000 us
+P99 latency     : 288.000 us
+Fairness index  : 0.9993
+CPU user time   : 143.594 ms
+CPU system time : 3.055 ms
+CPU utilization : 682.69% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 10/10 ----------------
+
+MUTEX | Producers=4 Consumers=4
+Wall time       : 21.095 ms
+Throughput      : 3792367.86 events/sec
+Average latency : 90.606 us
+P95 latency     : 236.000 us
+P99 latency     : 285.000 us
+Fairness index  : 0.9991
+CPU user time   : 15.297 ms
+CPU system time : 85.708 ms
+CPU utilization : 478.81% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=4 Consumers=4
+Wall time       : 21.491 ms
+Throughput      : 3722488.48 events/sec
+Average latency : 260.038 us
+P95 latency     : 286.000 us
+P99 latency     : 289.000 us
+Fairness index  : 0.9967
+CPU user time   : 142.837 ms
+CPU system time : 3.135 ms
+CPU utilization : 679.22% of one CPU
+Consumed        : 80000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+
+====================================================
+CONFIGURATION: 8 Producers / 4 Consumers
+Total events: 160000
+====================================================
+
+---------------- RUN 1/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 56.330 ms
+Throughput      : 2840404.76 events/sec
+Average latency : 342.405 us
+P95 latency     : 427.000 us
+P99 latency     : 458.000 us
+Fairness index  : 0.9998
+CPU user time   : 51.437 ms
+CPU system time : 326.127 ms
+CPU utilization : 670.27% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 44.661 ms
+Throughput      : 3582544.05 events/sec
+Average latency : 260.634 us
+P95 latency     : 297.000 us
+P99 latency     : 315.000 us
+Fairness index  : 0.9865
+CPU user time   : 320.599 ms
+CPU system time : 10.045 ms
+CPU utilization : 740.34% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 2/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 57.491 ms
+Throughput      : 2783044.30 events/sec
+Average latency : 350.007 us
+P95 latency     : 460.000 us
+P99 latency     : 514.000 us
+Fairness index  : 0.9997
+CPU user time   : 51.833 ms
+CPU system time : 331.031 ms
+CPU utilization : 665.95% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 42.020 ms
+Throughput      : 3807710.61 events/sec
+Average latency : 251.189 us
+P95 latency     : 281.000 us
+P99 latency     : 289.000 us
+Fairness index  : 0.9958
+CPU user time   : 284.206 ms
+CPU system time : 4.067 ms
+CPU utilization : 686.04% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 3/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 56.345 ms
+Throughput      : 2839648.59 events/sec
+Average latency : 343.082 us
+P95 latency     : 439.000 us
+P99 latency     : 469.000 us
+Fairness index  : 0.9990
+CPU user time   : 50.952 ms
+CPU system time : 326.865 ms
+CPU utilization : 670.54% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 37.739 ms
+Throughput      : 4239645.99 events/sec
+Average latency : 214.268 us
+P95 latency     : 253.000 us
+P99 latency     : 275.000 us
+Fairness index  : 0.9859
+CPU user time   : 246.837 ms
+CPU system time : 3.875 ms
+CPU utilization : 664.33% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 4/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 60.280 ms
+Throughput      : 2654280.03 events/sec
+Average latency : 367.392 us
+P95 latency     : 467.000 us
+P99 latency     : 523.000 us
+Fairness index  : 0.9998
+CPU user time   : 59.786 ms
+CPU system time : 346.026 ms
+CPU utilization : 673.21% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 43.209 ms
+Throughput      : 3702932.26 events/sec
+Average latency : 257.172 us
+P95 latency     : 293.000 us
+P99 latency     : 320.000 us
+Fairness index  : 0.9845
+CPU user time   : 297.399 ms
+CPU system time : 5.243 ms
+CPU utilization : 700.41% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 5/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 54.866 ms
+Throughput      : 2916195.82 events/sec
+Average latency : 327.065 us
+P95 latency     : 434.000 us
+P99 latency     : 473.000 us
+Fairness index  : 0.9994
+CPU user time   : 49.789 ms
+CPU system time : 313.379 ms
+CPU utilization : 661.92% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 39.029 ms
+Throughput      : 4099515.74 events/sec
+Average latency : 164.062 us
+P95 latency     : 257.000 us
+P99 latency     : 262.000 us
+Fairness index  : 0.9612
+CPU user time   : 283.419 ms
+CPU system time : 4.769 ms
+CPU utilization : 738.39% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 6/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 57.657 ms
+Throughput      : 2775031.65 events/sec
+Average latency : 351.217 us
+P95 latency     : 449.000 us
+P99 latency     : 492.000 us
+Fairness index  : 0.9991
+CPU user time   : 58.040 ms
+CPU system time : 330.697 ms
+CPU utilization : 674.22% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 43.345 ms
+Throughput      : 3691313.88 events/sec
+Average latency : 268.901 us
+P95 latency     : 284.000 us
+P99 latency     : 289.000 us
+Fairness index  : 0.9950
+CPU user time   : 288.642 ms
+CPU system time : 7.278 ms
+CPU utilization : 682.71% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 7/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 60.499 ms
+Throughput      : 2644671.81 events/sec
+Average latency : 366.942 us
+P95 latency     : 458.000 us
+P99 latency     : 494.000 us
+Fairness index  : 0.9999
+CPU user time   : 60.153 ms
+CPU system time : 346.755 ms
+CPU utilization : 672.59% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 38.490 ms
+Throughput      : 4156923.88 events/sec
+Average latency : 199.058 us
+P95 latency     : 251.000 us
+P99 latency     : 273.000 us
+Fairness index  : 0.9531
+CPU user time   : 270.852 ms
+CPU system time : 3.352 ms
+CPU utilization : 712.40% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 8/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 56.366 ms
+Throughput      : 2838590.64 events/sec
+Average latency : 342.158 us
+P95 latency     : 439.000 us
+P99 latency     : 476.000 us
+Fairness index  : 0.9998
+CPU user time   : 51.056 ms
+CPU system time : 328.957 ms
+CPU utilization : 674.19% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 37.695 ms
+Throughput      : 4244594.77 events/sec
+Average latency : 200.359 us
+P95 latency     : 243.000 us
+P99 latency     : 245.000 us
+Fairness index  : 0.9981
+CPU user time   : 257.385 ms
+CPU system time : 4.055 ms
+CPU utilization : 693.57% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 9/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 55.224 ms
+Throughput      : 2897291.03 events/sec
+Average latency : 334.889 us
+P95 latency     : 433.000 us
+P99 latency     : 479.000 us
+Fairness index  : 0.9997
+CPU user time   : 50.467 ms
+CPU system time : 321.576 ms
+CPU utilization : 673.70% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 42.756 ms
+Throughput      : 3742164.84 events/sec
+Average latency : 267.453 us
+P95 latency     : 283.000 us
+P99 latency     : 285.000 us
+Fairness index  : 0.9921
+CPU user time   : 286.102 ms
+CPU system time : 5.512 ms
+CPU utilization : 682.04% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+---------------- RUN 10/10 ----------------
+
+MUTEX | Producers=8 Consumers=4
+Wall time       : 57.675 ms
+Throughput      : 2774165.58 events/sec
+Average latency : 349.729 us
+P95 latency     : 446.000 us
+P99 latency     : 489.000 us
+Fairness index  : 0.9997
+CPU user time   : 52.206 ms
+CPU system time : 338.458 ms
+CPU utilization : 677.35% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+LOCK-FREE | Producers=8 Consumers=4
+Wall time       : 38.761 ms
+Throughput      : 4127860.48 events/sec
+Average latency : 233.757 us
+P95 latency     : 254.000 us
+P99 latency     : 267.000 us
+Fairness index  : 0.9979
+CPU user time   : 261.790 ms
+CPU system time : 3.667 ms
+CPU utilization : 684.86% of one CPU
+Consumed        : 160000
+Missing         : 0
+Duplicates      : 0
+Invalid         : 0
+Errors          : 0
+[PASS] Validation passed.
+
+====================================================
+FINAL VALIDATION
+====================================================
+Total validation failures: 0
+[PASS] ALL BENCHMARK VALIDATIONS PASSED.

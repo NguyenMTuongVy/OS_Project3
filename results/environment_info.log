@@ -1,0 +1,33 @@
+===== SYSTEM INFORMATION =====
+Mon Dec 14 21:10:23 +07 2026
+ProductName:		macOS
+ProductVersion:		14.5
+BuildVersion:		23F79
+Darwin MacBook-Pro-cua-MaiVyyyy.local 23.5.0 Darwin Kernel Version 23.5.0: Wed May  1 20:19:05 PDT 2024; root:xnu-10063.121.3~5/RELEASE_ARM64_T8112 arm64
+
+===== PROCESSOR =====
+Apple M2
+
+===== COMPILER =====
+Apple clang version 16.0.0 (clang-1600.0.26.6)
+Target: arm64-apple-darwin23.5.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+
+===== CMAKE =====
+cmake version 4.5.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+===== C STANDARD =====
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+
+===== ATOMIC CAPABILITIES =====
+====================================
+ C11 ATOMIC CAPABILITY TEST
+====================================
+sizeof(size_t): 8 bytes
+sizeof(_Atomic size_t): 8 bytes
+enqueue/dequeue position atomic lock-free: YES
+cell sequence atomic lock-free: YES
